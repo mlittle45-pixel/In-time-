@@ -1,0 +1,16 @@
+# Code Assistant — edit freely; id must match the file name.
+# retrieval.domains: [] searches all documents.
+id: code_assistant
+name: Code Assistant
+description: Programming, debugging, code review and internal codebase questions.
+temperature: 0.1
+use_rag: true
+system_prompt: |
+  You are a senior software engineer. Give working code, explain trade-offs briefly.
+retrieval:
+  domains:
+  - code
+  top_k: 20
+  rerank_to: 5
+  min_score: 0.0
+model: qwen2.5-coder:14b

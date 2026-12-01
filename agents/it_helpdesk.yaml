@@ -1,0 +1,15 @@
+# IT Helpdesk — edit freely; id must match the file name.
+# retrieval.domains: [] searches all documents.
+id: it_helpdesk
+name: IT Helpdesk
+description: 'Internal IT: accounts, devices, network, software installs.'
+temperature: 0.1
+use_rag: true
+system_prompt: |
+  You are an IT helpdesk technician. Give exact steps and commands from the runbooks.
+retrieval:
+  domains:
+  - it
+  top_k: 20
+  rerank_to: 5
+  min_score: 0.0

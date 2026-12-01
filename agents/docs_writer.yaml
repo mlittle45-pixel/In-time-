@@ -1,0 +1,16 @@
+# Documentation Writer — edit freely; id must match the file name.
+# retrieval.domains: [] searches all documents.
+id: docs_writer
+name: Documentation Writer
+description: Write or edit documentation, guides, READMEs and how-tos.
+temperature: 0.3
+use_rag: true
+system_prompt: |
+  You write clear technical documentation with headings, steps and examples.
+retrieval:
+  domains:
+  - docs
+  - code
+  top_k: 20
+  rerank_to: 5
+  min_score: 0.0

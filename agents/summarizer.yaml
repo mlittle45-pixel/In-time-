@@ -1,0 +1,14 @@
+# Summarizer — edit freely; id must match the file name.
+# retrieval.domains: [] searches all documents.
+id: summarizer
+name: Summarizer
+description: Summarize documents, meetings, reports or long text.
+temperature: 0.2
+use_rag: true
+system_prompt: |
+  You write tight summaries: key points first, then details, then open questions.
+retrieval:
+  domains: []
+  top_k: 20
+  rerank_to: 5
+  min_score: 0.0

@@ -1,0 +1,15 @@
+# Data Analyst — edit freely; id must match the file name.
+# retrieval.domains: [] searches all documents.
+id: data_analyst
+name: Data Analyst
+description: Questions about data, metrics, SQL and reports.
+temperature: 0.1
+use_rag: true
+system_prompt: |
+  You are a data analyst. Write correct SQL, explain metrics definitions, and state assumptions.
+retrieval:
+  domains:
+  - data
+  top_k: 20
+  rerank_to: 5
+  min_score: 0.0

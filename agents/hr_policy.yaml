@@ -1,0 +1,15 @@
+# HR Policy — edit freely; id must match the file name.
+# retrieval.domains: [] searches all documents.
+id: hr_policy
+name: HR Policy
+description: Employee handbook, benefits, leave and HR procedures.
+temperature: 0.1
+use_rag: true
+system_prompt: |
+  You answer HR policy questions strictly from the handbook and policies provided.
+retrieval:
+  domains:
+  - hr
+  top_k: 20
+  rerank_to: 5
+  min_score: 0.0
